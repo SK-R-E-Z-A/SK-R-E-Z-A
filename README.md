@@ -1,0 +1,22 @@
+# Hi, I'm Arch 👋
+
+I'm Saiful Kabir Reza, a student from Bangladesh starting a Foundation in Information Technology at Xiamen University Malaysia in January 2027.
+
+I build desktop and mobile apps, mostly around AI and developer tools. Most of my projects ship with downloadable installers, so you can try them without building anything.
+
+## Featured projects
+
+| Project | What it is | Built with | Try it |
+| --- | --- | --- | --- |
+| [Archify](https://github.com/SK-R-E-Z-A/Archify) | Desktop AI coding assistant. It plans a change, waits for your approval, runs your coding agent, then checks the result. | Tauri v2, Rust, React 19, TypeScript | [Windows installer](https://github.com/SK-R-E-Z-A/Archify/releases/latest) |
+| [Arch launcher](https://github.com/SK-R-E-Z-A/arch-launcher) | Minimal Android home-screen launcher in plain Java: a 20.5 KB APK with no AndroidX or Gradle, measured against One UI Home on a real phone. | Java, Android SDK | [Android APK](https://github.com/SK-R-E-Z-A/arch-launcher/releases/latest) |
+| [GemiGPT](https://github.com/SK-R-E-Z-A/gemiGPT) | Standalone desktop app that sends one prompt to OpenAI and Gemini at the same time and merges the two answers into one. | Tauri v2, React, TypeScript | [Windows installer](https://github.com/SK-R-E-Z-A/gemiGPT/releases/latest) |
+| [3D Tetris](https://github.com/SK-R-E-Z-A/tetris-3d) | Tetris in full 3D, in the browser and as a native game. | Three.js, Godot 4 | [Play in browser](https://sk-r-e-z-a.github.io/tetris-3d/) |
+| [ReminderApp](https://github.com/SK-R-E-Z-A/Reminderapp) | Offline reminder app with categories, priorities, snooze and local notifications. | Expo, React Native, TypeScript, Jest | [Android APK](https://github.com/SK-R-E-Z-A/Reminderapp/releases/latest) |
+| [Wallet App](https://github.com/SK-R-E-Z-A/wallet-app) | Offline personal finance app with multi-currency wallets, budgets and recurring payments. | Flutter, Dart, SQLite | Build from source |
+
+Also: [PhoneSwap](https://github.com/SK-R-E-Z-A/Phoneswap), a front-end prototype of a phone buy, sell and swap marketplace.
+
+## Tools I use
+
+Rust · Java · TypeScript · React · Python · Django · Flutter · Dart · React Native · Three.js · Godot · Tauri · Git
