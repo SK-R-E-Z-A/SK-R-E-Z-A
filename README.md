@@ -2,7 +2,7 @@
 
 I'm Saiful Kabir Reza, a student from Bangladesh starting a Foundation in Information Technology at Xiamen University Malaysia in January 2027.
 
-I build desktop and mobile apps, mostly around AI and developer tools. Most of my projects ship with downloadable installers, so you can try them without building anything.
+I build desktop apps, Android apps and websites, mostly around AI and developer tools. Most of my projects ship with downloadable installers, so you can try them without building anything.
 
 ## Featured projects
 
